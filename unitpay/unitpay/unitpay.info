@@ -1,5 +1,6 @@
 name = Unitpay
 description = Module for UnitPay
+version = 7.x-2.0.1
 core = 7.x
 package = Commerce
 dependencies[] = commerce
